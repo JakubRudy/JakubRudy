@@ -1,5 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Jakub! 👋</h1>
+</div>
   <p>
     <strong>Third-year Applied Informatics Student at <a href="https://p.lodz.pl/">Lodz University of Technology</a></strong><br/>
     <em>Database Engineering Specialization • IT Technician</em>
@@ -13,7 +14,7 @@
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
-</div>
+
 
 ---
 
